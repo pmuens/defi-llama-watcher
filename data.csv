@@ -259,6 +259,7 @@ ID,Name,Category,Chain(s),URL
 7264,Megaswap,Dexs,MegaETH,
 7249,Lendao,Uncollateralized Lending,Solana,https://lendao.com
 7247,BabyDoge Bridge,Bridge,Base | Binance | Solana | TON,https://bridge.babydoge.com/
+7242,BLUE Protocol,Reserve Currency,Binance,https://gblue.xyz
 7241,DFlow Prediction Market,Interface,Solana,https://dflow.net/
 7234,Snap V2,Dexs,TAC,https://www.snap.club/
 7233,Syscall-SDK,Developer Tools,MegaETH,
@@ -328,7 +329,6 @@ ID,Name,Category,Chain(s),URL
 6594,SoliDex Finance V3,Dexs,Cronos,
 6577,t3rn Bridge,Bridge,Arbitrum | Base | Binance | Ethereum | Linea | Optimism | Unichain,https://www.t3rn.io
 6547,Mjolnir Exchange,Derivatives,Hemi,
-6534,Stabil Finance,Yield Aggregator,Arbitrum | Base | Cronos | Hyperliquid L1,https://stabil.finance
 6526,AmplifyFinance,Yield,Ethereum,
 6518,Warp Finance,Launchpad,Ethereum,
 6514,cronews,SoFi,Cronos,https://www.cronews.fun/
@@ -415,6 +415,7 @@ ID,Name,Category,Chain(s),URL
 5703,Zkfair,Canonical Bridge,Ethereum,
 5699,Rari Chain,Canonical Bridge,Arbitrum,https://rarichain.org/
 5670,Nexion Yield,Yield,Pulse,https://nexionpulse.com/
+5667,Sophon Farm,Farm,Ethereum | Sophon,https://farm.sophon.xyz/
 5646,SoneFi Perp,Derivatives,Soneium,
 5615,Zoth ZeUSD,CDP,Ethereum,https://app.zoth.io/zeusd
 5602,NODO,Prediction Market,Avalanche | Base | Binance | Celo | Polygon,
@@ -506,6 +507,7 @@ ID,Name,Category,Chain(s),URL
 5256,OxiSwap,Dexs,Fuel,
 5255,Bagful,Yield Aggregator,Linea,
 5254,Exmo,CEX,Bitcoin | Ethereum | EthereumClassic | TON | Tron,https://exmo.com
+5249,EddyFinance StableSwap,Dexs,ZetaChain,
 5246,makenow.meme,Launchpad,N/A,https://makenow.meme/en
 5240,Micro Credit Project,Uncollateralized Lending,HAQQ,
 5239,Taiko Drips,Farm,Taiko,
@@ -1343,7 +1345,6 @@ ID,Name,Category,Chain(s),URL
 3376,Aark Digital,Derivatives,Arbitrum,https://app.aark.digital/
 3375,EDEBASE,Derivatives,Base,
 3374,Ithil,Leveraged Farming,Arbitrum,
-3372,IceSwap,Dexs,Base,
 3367,PSY,CDP,Arbitrum,
 3366,CoChilli,Prediction Market,Base,
 3364,Themis-lsdFil,Liquid Staking,Filecoin,
@@ -1534,7 +1535,6 @@ ID,Name,Category,Chain(s),URL
 2916,Direct Exchange,Dexs,Kava,
 2913,Rising Undead,Gaming,Kava,
 2911,Aboard Exchange,Derivatives,Arbitrum | Avalanche | Base | Manta | Mantle | Polygon zkEVM | Scroll | zkSync Era,
-2910,Hydradex V3,Dexs,Hydra | Hydra Chain,https://hydradex.org/#/swap
 2909,zkDefi,Dexs,Polygon zkEVM,
 2905,FunBear,Services,Kava,
 2902,DAMX,Derivatives,Fantom,
@@ -1742,7 +1742,6 @@ ID,Name,Category,Chain(s),URL
 2496,FunDex,Dexs,Arbitrum | Kava | Optimism,
 2494,ReHold V1,Yield,Arbitrum | Avalanche | Binance | Fantom | Optimism | Polygon,
 2493,Brewlabs Yield,Yield,Binance | Ethereum | Polygon,
-2492,Monolith,Yield Aggregator,Ethereum,
 2488,DPEX,Derivatives,Polygon,
 2487,Stargaze,NFT Marketplace,Stargaze,https://www.stargaze.zone
 2483,Perennial V1,Derivatives,Arbitrum | Ethereum,
@@ -2101,6 +2100,7 @@ ID,Name,Category,Chain(s),URL
 1741,Starbank,Dexs,Astar,
 1739,Valerian,Yield,Astar,
 1737,EmberSwap,Dexs,smartBCH,
+1736,Muuu Finance,Yield,Astar,https://muuu.finance
 1735,BCHPad,Launchpad,smartBCH,
 1734,Ketchup Finance,Yield,Binance,
 1733,LNS,Dexs,smartBCH,
@@ -4779,7 +4779,6 @@ ID,Name,Category,Chain(s),URL
 7245,Pumex,DEX Aggregator,Injective,https://www.pumex.fi/
 7244,Harbor,Yield,Ethereum | MegaETH,https://app.harborfinance.io
 7243,OKLONG,Interface,N/A,
-7242,BLUE Protocol,Reserve Currency,Binance,https://gblue.xyz
 7240,StandX Bridge,Canonical Bridge,Binance | Solana,https://standx.com/referral?code=defillama
 7239,Tephra,DEX Aggregator,N/A,
 7238,Maxbid,Trading App,N/A,https://maxbid.pro
@@ -5386,6 +5385,7 @@ ID,Name,Category,Chain(s),URL
 6537,Hyperstable Vaults,Risk Curators,Hyperliquid L1,https://app.hyperstable.xyz
 6536,Boros,Interest Rate Derivatives,Arbitrum,https://boros.pendle.finance/markets
 6535,GAIB,RWA,N/A,https://aid.gaib.ai
+6534,Stabil Finance,Yield Aggregator,Arbitrum | Base | Cronos | Hyperliquid L1,https://stabil.finance
 6533,Consensus Liquidity DEX,Dexs,Klaytn,https://swapscanner.io/swap?from=0x02cbe46fb8a1f579254a9b485788f2d86cad51aa&to=0x0000000000000000000000000000000000000000
 6532,Adrastea LST,Liquid Staking,Solana,https://app.adrastea.fi/staking
 6531,Dexari Perps,Interface,N/A,https://dexari.com/
@@ -6143,7 +6143,6 @@ ID,Name,Category,Chain(s),URL
 5671,Hfun,Launchpad,N/A,https://hypurr.fun/
 5669,Tribe.run,SoFi,Solana,https://www.tribe.run/
 5668,SuperSwap Ink DEX Aggregator,DEX Aggregator,N/A,https://superswap.ink/
-5667,Sophon Farm,Farm,Ethereum | Sophon,https://farm.sophon.xyz/
 5665,ArtexSwap,Dexs,Artela,
 5664,Reti Pooling,Staking Pool,Algorand,https://reti.nodely.io/
 5663,EddyFinance V3,Dexs,ZetaChain,
@@ -6456,7 +6455,6 @@ ID,Name,Category,Chain(s),URL
 5258,Babylon Protocol,Restaking,Bitcoin,https://babylonlabs.io
 5252,Microchain,Dexs,Fuel,
 5251,Trueo,Prediction Market,Base,https://trueo.com/
-5249,EddyFinance StableSwap,Dexs,ZetaChain,
 5248,Fuel Bridge,Bridge,Ethereum,https://app.fuel.network/bridge
 5247,Kraken Bitcoin,Bridge,Bitcoin,https://www.kraken.com/kbtc
 5245,Seer,Prediction Market,Ethereum | xDai,https://seer.pm/
@@ -7448,6 +7446,7 @@ ID,Name,Category,Chain(s),URL
 3379,Yamato Protocol,CDP,Ethereum,https://app.yamato.fi/#/
 3377,friend.tech V1,SoFi,Base,https://www.friend.tech
 3373,SwapBased Perp,Derivatives,Base,https://perps.swapbased.finance
+3372,IceSwap,Dexs,Base,
 3371,Locus Finance,Yield,Arbitrum | Ethereum,
 3370,Sweep n Flip,NFT Marketplace,Abstract | ApeChain | Arbitrum | Base | Berachain | Ethereum | Hyperliquid L1 | Mode | Monad | Polygon | Ronin,https://sweepnflip.io/
 3369,Bounce Finance,Launchpad,Ethereum,https://www.bounce.finance
@@ -7704,6 +7703,7 @@ ID,Name,Category,Chain(s),URL
 2915,Tonic Cash,Privacy,Base | Klaytn | WEMIX,
 2914,Binance staked ETH,Liquid Staking,Binance | Ethereum,https://www.binance.com/en/wbeth
 2912,Onsen Swap,Dexs,zkSync Era,
+2910,Hydradex V3,Dexs,Hydra | Hydra Chain,https://hydradex.org/#/swap
 2908,stETH.win,Yield Lottery,Ethereum,
 2907,Chronos V1,Dexs,Arbitrum,
 2906,Joe V2.1,Dexs,Arbitrum | Avalanche | Binance | Ethereum,https://lfj.gg/arbitrum/trade
@@ -7895,6 +7895,7 @@ ID,Name,Category,Chain(s),URL
 2499,Eternal Finance,Yield,Aptos,https://eternalfinance.io
 2498,Umee,Lending,Ethereum | Umee,
 2495,UNO farm,Yield Aggregator,Aurora | Avalanche | Binance | Polygon,
+2492,Monolith,Yield Aggregator,Ethereum,
 2491,Liqwid,Lending,Cardano,https://v2.liqwid.finance/
 2490,Libre Swap,Dexs,Libre,https://dashboard.libre.org/swap
 2489,Caviar V1,NFT Marketplace,Ethereum,
@@ -8271,7 +8272,6 @@ ID,Name,Category,Chain(s),URL
 1750,CryptoSwap,Dexs,Binance,
 1740,LiNEAR Protocol,Liquid Staking,Near,https://linearprotocol.org
 1738,Bifrost Liquid Staking,Liquid Staking,Astar | Bifrost | Ethereum | Manta,https://app.bifrost.io/?channelId=17
-1736,Muuu Finance,Yield,Astar,https://muuu.finance
 1732,Verse,Dexs,Ethereum | smartBCH,https://verse.bitcoin.com
 1729,BlockNG,Dexs,smartBCH,
 1726,Meshswap,Dexs,Polygon,https://meshswap.fi
