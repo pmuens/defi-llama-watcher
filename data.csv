@@ -23,6 +23,7 @@ ID,Name,Category,Chain(s),URL
 9400,Gully Core,Dexs,Anubis | Base | Binance | Elysium Kinetiq | Robinhood Chain,
 9397,HedgeHood StockLend,Lending,Robinhood Chain,https://hedgehood.io/loan
 9394,Helios DEX,Dexs,Elysium Kinetiq,
+9382,Homer Liquidity Manager,Liquidity Manager,Elysium Kinetiq,
 9377,Kyte,Options,Robinhood Chain,
 9357,PeddleSwap V3,Dexs,Anubis | Arc | Base | Robinhood Chain,
 9356,PeddleSwap V2,Dexs,Anubis | Arc | Base | Robinhood Chain,
@@ -267,6 +268,7 @@ ID,Name,Category,Chain(s),URL
 7216,WarpX V2,Dexs,MegaETH,
 7199,Hypertrade V2,Dexs,Hyperliquid L1,
 7186,Oxedium,Dexs,Solana,
+7176,LotusDex V3,Dexs,Mantra,
 7175,LotusDex V2,Dexs,Mantra,
 7170,TydeShift,Dexs,Sui,
 7169,JOC Dex,Dexs,JOC,https://www.japanopenchain.org/en/
@@ -504,7 +506,6 @@ ID,Name,Category,Chain(s),URL
 5256,OxiSwap,Dexs,Fuel,
 5255,Bagful,Yield Aggregator,Linea,
 5254,Exmo,CEX,Bitcoin | Ethereum | EthereumClassic | TON | Tron,https://exmo.com
-5249,EddyFinance StableSwap,Dexs,ZetaChain,
 5246,makenow.meme,Launchpad,N/A,https://makenow.meme/en
 5240,Micro Credit Project,Uncollateralized Lending,HAQQ,
 5239,Taiko Drips,Farm,Taiko,
@@ -744,6 +745,7 @@ ID,Name,Category,Chain(s),URL
 4760,EthosX,Derivatives,Arbitrum | Binance,https://www.ethosx.finance
 4759,Credbull,Farm,Arbitrum | Bitlayer | Plume Mainnet | Polygon,
 4758,MoveGPT,Launchpad,Aptos,
+4754,Catalist,Liquid Staking,Endurance,
 4750,BBQSwap,Dexs,Ham,
 4746,BladeSwap CL,Dexs,Blast,https://bladeswap.xyz
 4745,BounceBit Ethena,Yield,Ethereum,https://portal.bouncebit.io/ethena
@@ -863,7 +865,6 @@ ID,Name,Category,Chain(s),URL
 4499,Litecoin,Chain,N/A,https://litecoin.org
 4498,SwapBlast V3,Dexs,Blast,
 4495,YOLO Games,Gaming,N/A,https://yologames.io/
-4494,Wise Lending V2,Lending,Arbitrum | Ethereum,
 4493,Lama Miner,Ponzi,Avalanche,
 4492,Ciento Exchange,Dexs,Planq,https://ciento.exchange
 4491,TonsOfFriends,SoFi,TON,
@@ -972,6 +973,7 @@ ID,Name,Category,Chain(s),URL
 4264,Muito Finance,Yield Aggregator,Mantle,
 4262,Hyperlock Finance,Yield,Blast,
 4261,Gomble Games,Farm,Binance,https://gomble.io/
+4258,Naka Dex,Dexs,Naka,
 4257,Definitive,DEX Aggregator,N/A,https://app.definitive.fi
 4256,Stability,Liquidity Manager,Base | Polygon | Sonic | re.al,https://stability.farm
 4253,Alien Finance,Lending,Blast,https://alien.finance
@@ -2783,6 +2785,8 @@ ID,Name,Category,Chain(s),URL
 117,RenVM,Bridge,Arbitrum | Avalanche | Binance | Ethereum | Fantom | Kava | Optimism | Polygon | Solana,
 115,Synthetix v1+v2,Synthetics,Ethereum | Optimism,https://synthetix.io
 <5471>,OpenTrade,RWA,N/A,https://www.opentrade.io
+9532,CardsIQ,Physical TCG,N/A,
+9531,Succinct,Developer Tools,N/A,
 9530,Guave,DEX Aggregator,N/A,
 9529,Wallet V Aster,Interface,N/A,https://walletv.io/
 9526,Carbium,DEX Aggregator,N/A,https://carbium.sh/quote
@@ -6013,7 +6017,7 @@ ID,Name,Category,Chain(s),URL
 5811,Smilee Finance gBERA,Liquid Staking,Berachain,https://smilee.finance/
 5810,Coinbase Bridge,Bridge,Bitcoin | Cardano | Doge | Litecoin | Ripple,https://help.coinbase.com/en/exchange/crypto-transfers/wrapped-assets
 5809,Flashbots,MEV,N/A,https://www.flashbots.net/
-5808,Meta Pool mpSOL,Liquid Restaking,Solana,https://www.metapool.app/stake?token=sol
+5808,Meta Pool mpSOL,Liquid Restaking,Solana,https://sol.metapool.app
 5807,GoPlus Locker V2,Token Locker,Arbitrum | Base | Binance | Ethereum,https://gopluslabs.io
 5806,Bloom Trading Bot,Telegram Bot,N/A,https://www.bloombot.app/
 5805,R-Planet,Gaming,Wax,
@@ -6452,6 +6456,7 @@ ID,Name,Category,Chain(s),URL
 5258,Babylon Protocol,Restaking,Bitcoin,https://babylonlabs.io
 5252,Microchain,Dexs,Fuel,
 5251,Trueo,Prediction Market,Base,https://trueo.com/
+5249,EddyFinance StableSwap,Dexs,ZetaChain,
 5248,Fuel Bridge,Bridge,Ethereum,https://app.fuel.network/bridge
 5247,Kraken Bitcoin,Bridge,Bitcoin,https://www.kraken.com/kbtc
 5245,Seer,Prediction Market,Ethereum | xDai,https://seer.pm/
@@ -6692,7 +6697,6 @@ ID,Name,Category,Chain(s),URL
 4757,Symbiotic,Collateral Markets,Ethereum,https://symbiotic.fi
 4756,Mellow Restaking,Liquid Restaking,Binance | Ethereum | Fraxtal | Lisk | Monad,https://mellow.finance/
 4755,MagicSea LB,Dexs,IOTA EVM,https://app.magicsea.finance/swap
-4754,Catalist,Liquid Staking,Endurance,
 4753,Hana Finance,Lending,Taiko,
 4752,Maverick V2,Dexs,Arbitrum | Base | Binance | Ethereum | Scroll | zkSync Era,https://www.mav.xyz
 4751,The Vault Liquid Staking,Liquid Staking,Solana,https://thevault.finance
@@ -6826,6 +6830,7 @@ ID,Name,Category,Chain(s),URL
 4500,firefly,Dexs,Manta,https://fireflydex.io
 4497,Credit Guild,Lending,Arbitrum,
 4496,Ebisus Bay,Dexs,Cronos | Cronos zkEVM,https://app.ebisusbay.com/
+4494,Wise Lending V2,Lending,Arbitrum | Ethereum,
 4489,GammaSwap Open Interest,Options,Arbitrum | Base | Ethereum,https://app.gammaswap.com/
 4487,Hinkal,Privacy,Arbitrum | Arc | Base | Binance | Ethereum | Optimism | Polygon | Robinhood Chain | Solana | Tempo | Tron,https://hinkal.pro
 4486,Olive Network,Farm,Arbitrum | Ethereum,
@@ -6947,7 +6952,6 @@ ID,Name,Category,Chain(s),URL
 4263,Gaming DEX,Dexs,DeFiVerse | Hyperliquid L1 | MegaETH | Oasys,https://www.gaming-dex.com
 4260,Ra Exchange,Dexs,Fraxtal,
 4259,ETCMC DEX,Dexs,EthereumClassic,https://swap.etcmc.xyz/#/swap
-4258,Naka Dex,Dexs,Naka,
 4255,Monroe Protocol,CDP,Avalanche | Ethereum | Manta,
 4254,Chromatic Protocol,Derivatives,Arbitrum,https://www.chromatic.finance
 4251,Graphene by Velocimeter,Dexs,Base | Fantom | IOTA EVM | Mantle,
@@ -7426,7 +7430,7 @@ ID,Name,Category,Chain(s),URL
 3409,SwapBased Concentrated Liquidity,Dexs,Base,https://swapbased.finance/#/swap
 3408,Lynex V2,Dexs,Linea,https://app.lynex.fi/
 3407,Fuzio,Dexs,Sei,
-3405,Meta Pool ETH,Liquid Staking,Ethereum,https://metapool.app
+3405,Meta Pool ETH,Liquid Staking,Ethereum,https://main.metapool.app/stake?token=ethereum
 3404,ABEx Finance,Derivatives,Sui,https://abex.fi/app/trade
 3400,duckpools,Lending,Ergo,https://duckpools.io
 3397,Binary Swap,Dexs,Op_Bnb,
@@ -8802,7 +8806,7 @@ ID,Name,Category,Chain(s),URL
 561,Alita Finance,Dexs,Binance,
 559,Dapp Account DAO,Yield,EOS,
 558,Magic Land,Yield,Arbitrum | IoTeX,
-557,Meta Pool Near,Liquid Staking,Aurora | Near,https://metapool.app
+557,Meta Pool Near,Liquid Staking,Aurora | Near,https://main.metapool.app/stake?token=near
 556,Defi Kingdoms,Dexs,Harmony | Klaytn,https://www.defikingdoms.com
 554,StormSwap,Yield,Avalanche | Cronos,
 549,Vigor,Lending,EOS,
