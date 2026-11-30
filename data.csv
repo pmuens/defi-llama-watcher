@@ -1,4 +1,5 @@
 ID,Name,Category,Chain(s),URL
+9533,Lumina Perps,Derivatives,Binance,
 9528,Stoxes.fun,Launchpad,Binance,
 9527,Pear Vaults,Yield,Hyperliquid L1,https://www.pear.garden/
 9521,Own,CDP,Robinhood Chain,
@@ -158,6 +159,7 @@ ID,Name,Category,Chain(s),URL
 8199,HOODZ,Gaming,Robinhood Chain,
 8198,DropSwap,DEX Aggregator,Arbitrum | Robinhood Chain,https://dropswap.finance
 8195,HoodPump,Launchpad,Robinhood Chain,
+8191,Basalt Vault,Yield,Arbitrum,https://btva.io
 8186,RobinSwap V2,Dexs,Robinhood Chain,https://www.robinswap.finance
 8154,Cleave,Options,Ethereum,
 8150,SukukFi,RWA,Berachain,https://sukuk.fi
@@ -298,7 +300,6 @@ ID,Name,Category,Chain(s),URL
 6971,Rocky,CDP,Sei,
 6959,Lucky Peaches,Lending,Hemi | Hyperliquid L1,
 6932,FlowSwap V2,Dexs,Flow,
-6892,PrimeFi,Lending,Base | Hyperliquid L1 | XDC,https://primefi.xyz/
 6887,Liquify Protocol,Liquidity Automation,Radix,
 6884,Aquifer,Dexs,Solana,https://aquiferdex.io/
 6876,Sharwa.Finance,Derivatives,Arbitrum,https://sharwa.finance/
@@ -470,6 +471,7 @@ ID,Name,Category,Chain(s),URL
 5378,Ocelex V1,Dexs,Zircuit,
 5377,BlazingApp,Trading App,N/A,https://blazingapp.com
 5372,SuperSwap V2,Dexs,Optimism,
+5370,SRWA Lending,Lending,Radix,https://srwa.io
 5367,PowPeg Fast Mode,Bridge,RSK,https://powpeg.rootstock.io
 5366,Shido Dex V2,Dexs,Shido,https://shido.io/
 5365,SuiDollar Basis,Basis Trading,Sui,
@@ -507,7 +509,6 @@ ID,Name,Category,Chain(s),URL
 5256,OxiSwap,Dexs,Fuel,
 5255,Bagful,Yield Aggregator,Linea,
 5254,Exmo,CEX,Bitcoin | Ethereum | EthereumClassic | TON | Tron,https://exmo.com
-5249,EddyFinance StableSwap,Dexs,ZetaChain,
 5246,makenow.meme,Launchpad,N/A,https://makenow.meme/en
 5240,Micro Credit Project,Uncollateralized Lending,HAQQ,
 5239,Taiko Drips,Farm,Taiko,
@@ -729,6 +730,7 @@ ID,Name,Category,Chain(s),URL
 4792,ScorePlay.xyz,Prediction Market,Base | Sophon,
 4791,Hop Aggregator,DEX Aggregator,N/A,
 4789,AirDAO Hera pool,Chain,AirDAO,
+4788,Dusa Protocol,Dexs,Massa,https://app.dusa.io/
 4787,Jax Finance,Lending,Taiko,
 4784,Pu239,Lending,Map,
 4782,NetWeave Vaults,Yield,Mode,
@@ -2675,7 +2677,6 @@ ID,Name,Category,Chain(s),URL
 606,RocketSwap,Dexs,Lamden,
 598,ShapeShift,Dexs,Arbitrum | Ethereum | Polygon | xDai,https://shapeshift.com
 596,Flux Protocol,Lending,Arbitrum | Binance | Conflux | Ethereum | OKExChain | Polygon,
-585,Popsicle Finance,Liquidity Manager,Binance | Ethereum | Fantom | Polygon,
 584,1Swap,Dexs,Moonriver,
 578,The Dragon's Lair,Yield,Avalanche,
 574,Fuzz Finance,Dexs,Harmony,
@@ -2785,7 +2786,7 @@ ID,Name,Category,Chain(s),URL
 117,RenVM,Bridge,Arbitrum | Avalanche | Binance | Ethereum | Fantom | Kava | Optimism | Polygon | Solana,
 115,Synthetix v1+v2,Synthetics,Ethereum | Optimism,https://synthetix.io
 <5471>,OpenTrade,RWA,N/A,https://www.opentrade.io
-9532,CardsIQ,Physical TCG,N/A,
+9532,CardsIQ,Physical TCG,N/A,https://cardsiq.io
 9531,Succinct,Developer Tools,N/A,
 9530,Guave,DEX Aggregator,N/A,
 9529,Wallet V Aster,Interface,N/A,https://walletv.io/
@@ -3949,7 +3950,6 @@ ID,Name,Category,Chain(s),URL
 8194,7.exchange,DEX Aggregator,N/A,https://7.exchange
 8193,Cherum DEX Aggregator,DEX Aggregator,N/A,https://cherum.io
 8192,Cherum Bridge Aggregator,Bridge Aggregator,N/A,https://cherum.io
-8191,Basalt Vault,Yield,Arbitrum,https://btva.io
 8190,UNCX Network Solana,Token Locker,Solana,https://uncx.network/
 8189,keep.coffee,Launchpad,Robinhood Chain | Solana,https://keep.coffee
 8188,NOTCH,Launchpad,Solana,https://notch.fund
@@ -5072,6 +5072,7 @@ ID,Name,Category,Chain(s),URL
 6896,Zia,Dexs,0G,https://zia.finance/
 6894,Rho X,Interest Rate Derivatives,Ethereum,https://x.rho.trading/
 6893,ORE Protocol,Gamified Mining,N/A,https://ore.supply
+6892,PrimeFi,Lending,Base | Hyperliquid L1 | XDC,https://primefi.xyz/
 6891,Streme,Launchpad,Base,https://streme.fun
 6890,UltraYield Vaults,Onchain Capital Allocator,Ethereum,https://ultrayield.app/
 6889,Hybra V4,Dexs,Hyperliquid L1,https://www.hybra.finance?code=GRYN2U
@@ -6374,7 +6375,6 @@ ID,Name,Category,Chain(s),URL
 5375,Zircuit,Canonical Bridge,Ethereum,https://www.zircuit.com/
 5373,SuperSwap V3,Dexs,Optimism,
 5371,Farmix,Leveraged Farming,TON,
-5370,SRWA Lending,Lending,Radix,https://srwa.io
 5369,reddex,Dexs,Binance | Ethereum | Redbelly,https://reddex.io
 5368,Avalon USDaLend,Lending,Corn | IoTeX | Sei | Sonic | Taiko | Zircuit,https://usdalend.avalonfinance.xyz/
 5363,TONCO V1,Dexs,TON,https://tonco.io
@@ -6455,6 +6455,7 @@ ID,Name,Category,Chain(s),URL
 5258,Babylon Protocol,Restaking,Bitcoin,https://babylonlabs.io
 5252,Microchain,Dexs,Fuel,
 5251,Trueo,Prediction Market,Base,https://trueo.com/
+5249,EddyFinance StableSwap,Dexs,ZetaChain,
 5248,Fuel Bridge,Bridge,Ethereum,https://app.fuel.network/bridge
 5247,Kraken Bitcoin,Bridge,Bitcoin,https://www.kraken.com/kbtc
 5245,Seer,Prediction Market,Ethereum | xDai,https://seer.pm/
@@ -6679,7 +6680,6 @@ ID,Name,Category,Chain(s),URL
 4794,Joe V2.2,Dexs,Arbitrum | Avalanche | Monad,https://lfj.gg/arbitrum/trade
 4793,Loop,Leveraged Farming,Binance | Ethereum | Scroll | XDC,
 4790,Bridgers,Dexs,Aptos | Arbitrum | Avalanche | Base | Binance | Ethereum | Fantom | Linea | OKExChain | Optimism | Polygon | Solana | Sui | TON | Tron | zkSync Era,https://bridgers.ai/
-4788,Dusa Protocol,Dexs,Massa,https://app.dusa.io/
 4786,time.fun,SoFi,Base,
 4785,Lovely Swap,Dexs,Base | Binance | Polygon,
 4783,OTSea,Dexs,Base | Blast | Ethereum,
@@ -8788,6 +8788,7 @@ ID,Name,Category,Chain(s),URL
 588,Mobius Money,Dexs,Celo,
 587,Maple,Lending,Bitcoin | Ethereum | Hyperliquid L1 | Ripple | Solana,https://www.maple.finance
 586,Tidal Finance,Insurance,Polygon,https://tidal.finance
+585,Popsicle Finance,Liquidity Manager,Binance | Ethereum | Fantom | Polygon,
 582,Ante Finance,Insurance,Arbitrum | Aurora | Avalanche | Binance | Ethereum | Fantom | Optimism | Polygon,https://ante.finance
 581,Morpheus Swap,Dexs,Fantom,
 580,SashimiSwap,Dexs,Binance | Ethereum | Heco,https://sashimi.cool/home/swap
