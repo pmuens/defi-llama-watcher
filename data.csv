@@ -1,6 +1,12 @@
 ID,Name,Category,Chain(s),URL
+9605,Deadstock,Physical TCG,N/A,https://deadstock.gg
 9604,Hypredict,Interface,N/A,https://www.hypredict.app
+9603,Looputo,Leveraged Farming,Ethereum,https://looputo.xyz
+9602,Memetics Finance,Dexs,Solana,
+9601,Arizal Exchange,Prediction Market,Arbitrum,
+9600,TEZEX,Dexs,Tezos,
 9599,Pangolin Aggregator,DEX Aggregator,N/A,https://www.pangolin.exchange/swap
+9598,Asentz,Liquidity Manager,Base,
 9597,Scallop scaSUI,Liquid Staking,Sui,https://app.scallop.io
 9596,Arrow Finance,CDP,Robinhood Chain,
 9595,ATOMA Perps,Interface,N/A,https://atoma.fi
@@ -1675,7 +1681,7 @@ ID,Name,Category,Chain(s),URL
 7907,Euclid Protocol,Cross Chain Bridge,0G | Arbitrum | Base | Binance | Ethereum | Hyperliquid L1 | Monad | Optimism | Polygon | Somnia,https://euclidprotocol.io/
 7906,Zerion Aggregator,DEX Aggregator,N/A,https://zerion.io
 7905,CROSS Staking,Staking Pool,CROSS,https://stake.ogfcorp.com/
-7904,Galaxy Curation,Risk Curators,Arc | Base | Ethereum | Robinhood Chain | Stable,https://www.galaxy.com/
+7904,Galaxy Curation,Risk Curators,Arc | Base | Ethereum | Robinhood Chain | Solana | Stable,https://www.galaxy.com/
 7903,MegaChad,Gamified Mining,MegaETH,
 7902,PRED,Prediction Market,Base,https://www.pred.app/
 7901,death.fun,Luck Games,Abstract,https://death.fun
@@ -2730,7 +2736,7 @@ ID,Name,Category,Chain(s),URL
 6810,SomniaLend,Lending,Somnia,https://app.somnialend.finance/
 6809,TokenWorks,NFT Automated Strategies,Ethereum,https://www.nftstrategy.fun/
 6808,SingularV,Risk Curators,Ethereum,https://app.morpho.org/ethereum/curator/singularv
-6807,Sentora Curator,Risk Curators,Ethereum | Ink | Solana | Tempo,https://sentora.com/
+6807,Sentora Curator,Risk Curators,Ethereum | Ink | Plasma | Solana | Tempo,https://sentora.com/
 6806,Keyring,Risk Curators,Avalanche | Ethereum,https://app.euler.finance/governor/keyring?network=avalanche
 6805,Avantgarde,Risk Curators,Base | Ethereum,
 6804,alphagrowth,Risk Curators,Base | Ethereum | Linea | Monad | Unichain,https://app.euler.finance/governor/alphagrowth?network=unichain
@@ -3309,7 +3315,7 @@ ID,Name,Category,Chain(s),URL
 6213,Tulipa Capital,Risk Curators,Avalanche | BOB | Base | Berachain | Binance | Ethereum | Monad | TAC,https://www.tulipa.capital
 6212,Steakhouse Financial,Risk Curators,Arbitrum | Arc | Base | Corn | Ethereum | Katana | Monad | Polygon | Robinhood Chain | Solana | Unichain | X Layer,https://www.steakhouse.financial/
 6211,Relend Network,Risk Curators,Base | Ethereum | Swellchain,
-6210,Re7 Labs,Risk Curators,Arc | Avalanche | BOB | Base | Berachain | Binance | Ethereum | Linea | Optimism | Plasma | Plume Mainnet | Polygon | Sonic | Starknet | TAC | Unichain | World Chain,https://www.re7labs.xyz
+6210,Re7 Labs,Risk Curators,Arc | Avalanche | BOB | Base | Berachain | Binance | Ethereum | Etherlink | Linea | Optimism | Plasma | Plume Mainnet | Polygon | Solana | Sonic | Starknet | TAC | Unichain | World Chain,https://www.re7labs.xyz
 6209,Ouroboros Capital,Risk Curators,Ethereum | Monad,https://yuzu.money/
 6208,MEV Capital,Risk Curators,Arbitrum | Avalanche | Base | Berachain | Binance | Ethereum | Hyperliquid L1 | Plume | Polygon | Sonic | Sui | Unichain,
 6207,M11 Credit,Risk Curators,Ethereum,https://www.m11credit.com/
@@ -3722,7 +3728,7 @@ ID,Name,Category,Chain(s),URL
 5788,Unit,Bridge,Avalanche | Base | Bitcoin | Ethereum | Monad | Plasma | Solana | Zcash,https://hyperunit.xyz/deposit
 5787,Meta Pool stIP,Liquid Staking,Story,https://main.metapool.app/
 5786,Doppler Finance,CeDeFi,Ethereum | Ripple,https://app.doppler.finance
-5785,BitFi Basis,Basis Trading,Base | Binance | Bitlayer | CORE | Ethereum | Hemi | Pharos,https://www.bitfi.one
+5785,BitFi Basis,Basis Trading,Base | Binance | Bitlayer | CORE | Ethereum | Hemi | Pharos | Solana,https://www.bitfi.one
 5784,Haedal AMM Protocol,Dexs,Sui,https://haedal.xyz/
 5783,Takara Lend,Lending,Sei,https://app.takaralend.com/
 5782,Verio,Liquid Staking,Story,https://www.verio.network/staking
@@ -5722,7 +5728,7 @@ ID,Name,Category,Chain(s),URL
 3735,Baki,CDP,Avalanche,
 3734,TURNUP,SoFi,Binance,
 3733,Chat3,SoFi,Mantle,
-3732,Robinhood,CEX,Avalanche | Bitcoin | Ethereum | Polygon | Robinhood Chain,https://robinhood.com
+3732,Robinhood,CEX,Arbitrum | Avalanche | Base | Binance | Bitcoin | Ethereum | Optimism | Polygon | Robinhood Chain,https://robinhood.com
 3731,Xave Finance,Dexs,Avalanche | Ethereum | Polygon,https://xave.co
 3730,hi.market,SoFi,Arbitrum | Base | Ethereum | zkSync Era,
 3729,B2B,Algo-Stables,Binance,https://b2b.money
@@ -7124,13 +7130,13 @@ ID,Name,Category,Chain(s),URL
 2278,Quoll,Yield,Binance,https://quoll.finance
 2277,Weld Finance,Farm,Kava,
 2276,HTX,CEX,Algorand | Arbitrum | Avalanche | Binance | Bitcoin | CORE | Cardano | Doge | EOS | Ethereum | Litecoin | Optimism | Polygon | Ripple | Solana | Starknet | Sui | TON | Tron,https://www.htx.com/
-2275,Bitfinex,CEX,Algorand | Aptos | Avalanche | Bitcoin | Cardano | Cosmos | Doge | EOS | Elrond | Ethereum | EthereumClassic | Fantom | Litecoin | Near | Polkadot | Polygon | Solana | Tezos | Tron | Zilliqa,https://www.bitfinex.com
+2275,Bitfinex,CEX,Algorand | Aptos | Arbitrum | Avalanche | Bitcoin | Cardano | Cosmos | Doge | EOS | Elrond | Ethereum | EthereumClassic | Fantom | Hyperliquid L1 | Litecoin | Near | Optimism | Plasma | Polkadot | Polygon | Solana | Tezos | Tron | Zilliqa,https://www.bitfinex.com
 2274,KuCoin,CEX,0G | Akash | Algorand | Allora | Aptos | Arbitrum | Arc | Arweave | Astar | Aurora | Avalanche | BSV Blockchain | Babylon Genesis | BandChain | Base | Berachain | Bifrost | Binance | Bitcoin | Bitcoincash | Bitgert | Bitlayer | Bittensor | Canton | Cardano | Casper | Celestia | Celo | Conflux | Constellation | Cosmos | Coti | Dash | Decred | Doge | EOS | Electroneum | Elrond | Ergo | Ethereum | EthereumClassic | EthereumPoW | Etherlink | Filecoin | Flare | Flux | Fogo | HashKey Chain | Hedera | Hyperliquid L1 | ICP | IOTA | Initia | Injective | IoTeX | Kaspa | Kava | Klaytn | Kucoin | LUKSO | Linea | Litecoin | Manta | Mantle | Mantra | Matchain | MegaETH | Merlin | Metis | Mina | Monad | Near | Neo3 | Nervos | Nibiru | Oasis | Ontology | Optimism | Orai | Osmosis | Peaq | Persistence | Plasma | Polkadot | Polygon | Proton | Radix | Ripple | Robinhood Chain | Ronin | Scroll | Secret | Sei | Solana | Somnia | Sonic | Stable | Stacks | Starknet | Stellar | Story | Stratis | Sui | Supra | TON | Taiko | Telos | Terra | Terra2 | Tezos | Theta | Thorchain | Tron | Vana | VeChain | WEMIX | World Chain | XDC | XION | ZIGChain | Zcash | ZetaChain | Zilliqa | dYdX | zkSync Era,https://www.kucoin.com
 2273,Deribit,CEX,Binance | Bitcoin | Ethereum | EthereumPoW | Ripple | Solana,https://www.deribit.com
 2272,OKX,CEX,Aptos | Arbitrum | Avalanche | Base | Bitcoin | Bitcoincash | Doge | Ethereum | EthereumClassic | Filecoin | Linea | Litecoin | Optimism | Polkadot | Polygon | Ripple | Scroll | Solana | Starknet | Sui | TON | Tron | X Layer | zkSync Era,https://www.okx.com
 2271,Wompie,Yield,Arbitrum | Binance,https://www.magpiexyz.io
 2270,Crypto-com,CEX,Arbitrum | Avalanche | Binance | Bitcoin | Ethereum | Fantom | Optimism | Polygon,https://crypto.com
-2269,Binance CEX,CEX,Algorand | Aptos | Arbitrum | Arc | Avalanche | Base | Binance | Bitcoin | Bitcoincash | Cardano | Celo | Chiliz | Doge | Ethereum | Fantom | Hedera | Kava | Klaytn | Litecoin | Manta | Near | Op_Bnb | Optimism | Plasma | Polkadot | Polygon | Ripple | Robinhood Chain | Ronin | Scroll | Sei | Solana | Sonic | Starknet | Stellar | Sui | TON | Tezos | Tron | World Chain | Zcash | zkSync Era,https://www.binance.com
+2269,Binance CEX,CEX,Algorand | Aptos | Arbitrum | Arc | Avalanche | Base | Berachain | Binance | Bitcoin | Bitcoincash | Cardano | Celo | Chiliz | Doge | Ethereum | Fantom | Hedera | Hyperliquid L1 | Kava | Klaytn | Litecoin | Manta | Near | Op_Bnb | Optimism | Plasma | Plume Mainnet | Polkadot | Polygon | Ripple | Robinhood Chain | Ronin | Scroll | Sei | Solana | Sonic | Stable | Starknet | Stellar | Sui | TON | Tezos | Tron | World Chain | Zcash | zkSync Era,https://www.binance.com
 2268,Optyfi,Yield Aggregator,Ethereum | Polygon,
 2267,Kava Boost,Farm,Kava,https://app.kava.io/home
 2266,Kava Earn,Yield Aggregator,Kava,https://app.kava.io/home
